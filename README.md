@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Download Huggingface models, datasets, and spaces locally in<br /> seconds with optional WAV audio extraction.</strong>
+  <strong>Download Huggingface models, datasets, and spaces locally<br /> in seconds with optional WAV audio extraction.</strong>
 </p>
 
 <p align="center">
