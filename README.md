@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Huggingface repos on your disk in one click — models, datasets, spaces, and unpacked audio.</strong>
+  <strong>Huggingface repos on your disk in one click - models, datasets, spaces, and unpacked audio.</strong>
 </p>
 
 <p align="center">
