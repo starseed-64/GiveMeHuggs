@@ -1,0 +1,4 @@
+huggingface_hub
+# Optional: uncomment to enable WAV extraction for audio datasets
+# datasets
+# soundfile
