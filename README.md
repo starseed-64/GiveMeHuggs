@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Huggingface Repos on your disk in one click - models, datasets, spaces, and unpacked audio.</strong>
+  <strong>Download Huggingface models, datasets, and spaces locally in seconds<br />with optional WAV audio extraction.</strong>
 </p>
 
 <p align="center">
