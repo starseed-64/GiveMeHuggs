@@ -79,3 +79,10 @@ pip install -r requirements.txt
 5. Enter your Hugging Face access token if the repository is private or gated.
 6. Click **Download All Files** and monitor progress in the live log console.
 7. Click **Quit App** in the top-right when you are done to stop the background server.
+
+---
+
+## Contributors
+
+- **starseed-64** — Creator & Maintainer
+- **Antigravity** — AI Coding Assistant (Windows compatibility, macOS app fixes, UI integration, and documentation)
