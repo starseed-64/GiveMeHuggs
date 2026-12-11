@@ -2,8 +2,6 @@
   <img src="assets/givemehuggs_logo.png" alt="GiveMeHuggs Logo" width="180" />
 </p>
 
-<h1 align="center">GiveMeHuggs</h1>
-
 <p align="center">
   <strong>Hugging Face repos on your disk in one click — models, datasets, spaces, and unpacked audio.</strong>
 </p>
@@ -11,8 +9,6 @@
 <p align="center">
   <img src="assets/screenshot.png" alt="GiveMeHuggs Web UI Screenshot" width="680" />
 </p>
-
----
 
 ## Features
 
